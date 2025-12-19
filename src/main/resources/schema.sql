@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS employees (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  employee_number VARCHAR(50) NOT NULL UNIQUE,
+  department VARCHAR(255) NOT NULL,
+  auth_card_id VARCHAR(500)
+);
